@@ -1,0 +1,21 @@
+{
+  "name": "omada",
+  "description": "Connect your Omada workspace to search records, manage issues, read documents, and collaborate across spaces.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Metra Ltd",
+    "url": "https://www.omada.ws"
+  },
+  "homepage": "https://www.omada.ws",
+  "repository": "https://github.com/MetraLtd/omada-plugin",
+  "license": "Proprietary",
+  "keywords": [
+    "omada",
+    "issues",
+    "tickets",
+    "docs",
+    "project-management",
+    "workspace",
+    "collaboration"
+  ]
+}

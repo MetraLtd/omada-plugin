@@ -1,6 +1,6 @@
-# Omada for Google Antigravity
+# Omada Plugin
 
-Connect your [Omada](https://www.omada.ws) workspace to Google Antigravity across the Antigravity App, CLI, IDE extensions, and Remote Agents.
+Connect your [Omada](https://www.omada.ws) workspace to **Google Antigravity** (App, CLI, IDE extensions, and Remote Agents) and **Claude Code** over MCP with OAuth 2.1.
 
 ## Capabilities
 
@@ -16,9 +16,25 @@ Connect your [Omada](https://www.omada.ws) workspace to Google Antigravity acros
 
 Omada uses **OAuth 2.1** with open **RFC 7591 Dynamic Client Registration (DCR)** over Streamable HTTP (`https://www.omada.ws/api/mcp`).
 
-1. Install and enable the **Omada** plugin in Antigravity.
-2. When prompted, complete the OAuth sign-in flow in your browser and approve access.
+1. Install and enable the **Omada** plugin in Antigravity or Claude Code.
+2. Complete the OAuth sign-in flow in your browser when prompted.
 3. No manual API keys or client IDs are required.
+
+## Installation
+
+### Google Antigravity
+
+```bash
+agy plugin install https://github.com/MetraLtd/omada-plugin
+```
+
+### Claude Code
+
+Add this repository as a plugin marketplace or install from GitHub, or connect the remote MCP server directly:
+
+```bash
+claude mcp add --transport http omada https://www.omada.ws/api/mcp
+```
 
 ## Example Workflows
 
@@ -27,20 +43,12 @@ Omada uses **OAuth 2.1** with open **RFC 7591 Dynamic Client Registration (DCR)*
 - *"Search Omada for recent documents related to authentication"*
 - *"Create a new story in Omada under `EPC-011`"*
 
-## Installation
+## Local Validation (Antigravity)
 
-Install directly from GitHub with the Antigravity CLI:
-
-```bash
-agy plugin install https://github.com/MetraLtd/omada-plugin
-```
-
-## Local Validation & Testing
-
-Before submitting updates to the Antigravity Marketplace, validate and test locally with the Antigravity CLI:
+Because this is a multi-tool repository (shipping both `.antigravity-plugin/plugin.json` and `.claude-plugin/plugin.json`), validate without `--strict` (or filter expected other-tool warnings on `.mcp.json`):
 
 ```bash
-agy plugin validate --strict ./clients/agy
-agy plugin install ./clients/agy
+agy plugin validate ./clients/plugin
+agy plugin install ./clients/plugin
 agy plugin list
 ```
