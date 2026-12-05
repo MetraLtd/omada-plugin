@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "omada": {
+      "url": "https://www.omada.ws/api/mcp"
+    }
+  }
+}

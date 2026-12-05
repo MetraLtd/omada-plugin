@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "omada",
+  "displayName": "Omada",
+  "version": "1.0.0",
+  "description": "Connect your Omada workspace to search records, manage issues, read documents, and collaborate across spaces in Antigravity.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "List the open issues assigned to me in Omada",
+    "Search Omada for recent documents and meeting notes",
+    "Create a new issue in Omada with title, description, and priority"
+  ],
+  "author": {
+    "name": "Metra Ltd",
+    "url": "https://www.omada.ws"
+  },
+  "homepage": "https://www.omada.ws",
+  "repository": "https://github.com/MetraLtd/omada-plugin",
+  "license": "Proprietary",
+  "keywords": [
+    "omada",
+    "issues",
+    "tickets",
+    "docs",
+    "project-management",
+    "workspace",
+    "collaboration"
+  ]
+}
